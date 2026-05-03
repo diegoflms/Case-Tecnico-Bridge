@@ -4,13 +4,12 @@
 # As técnicas de engenharia de prompt aplicadas (role prompting, constraint-based prompting e output formatting) garantem que a resposta seja relevante, focada e estruturada de acordo com as necessidades do caso.
 
 import json
-import os
+import streamlit as st
 from typing import Any
-from dotenv import load_dotenv
 from openai import OpenAI
 
-load_dotenv()
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+api_key = st.secrets.get("OPENAI_API_KEY")
+client = OpenAI(api_key=api_key)
 
 EMAIL_SUMMARY_SCHEMA = {
     "type": "object",

@@ -54,10 +54,10 @@ pip install -r requirements.txt
 
 ## Configuração da API de IA
 
-Crie um arquivo `.env` na raiz do projeto com a chave da OpenAI:
+Crie um arquivo `secrets.toml` dentro da pasta `.streamlit` na raiz do projeto com a chave da OpenAI:
 
 ```env
-OPENAI_API_KEY=your_api_key_here
+OPENAI_API_KEY = "sua_chave_aqui"
 ```
 
 ## Como rodar

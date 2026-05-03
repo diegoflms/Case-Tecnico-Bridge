@@ -1,0 +1,16 @@
+filial_id,filial_nome,produto_canonico,valor_total_brl,volume_estimado_litros
+F005,Posto Litoral Norte,Gasolina Comum,110000,17488.076311605724
+F002,Auto Posto Central,Gasolina Comum,92000,14626.391096979332
+F001,Posto Bandeirantes,Gasolina Comum,85000,13513.513513513513
+F003,Posto São João,Gasolina Comum,71000,11287.758346581875
+F003,Posto São João,Diesel S10,67000,10244.648318042813
+F004,Posto Ipiranga Express,Gasolina Comum,66000,10492.845786963433
+F001,Posto Bandeirantes,Diesel S10,61000,9327.217125382263
+F002,Auto Posto Central,Etanol,58000,14111.92214111922
+F002,Auto Posto Central,Diesel S10,54000,8256.880733944954
+F004,Posto Ipiranga Express,Diesel S10,48000,7339.4495412844035
+F004,Posto Ipiranga Express,Etanol,45000,10948.905109489051
+F001,Posto Bandeirantes,Etanol,42000,10218.97810218978
+F005,Posto Litoral Norte,Diesel S10,41000,6269.113149847095
+F003,Posto São João,Etanol,38000,9245.74209245742
+F005,Posto Litoral Norte,Etanol,29000,7055.961070559611
